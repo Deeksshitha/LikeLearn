@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Modern Threaded To-Do</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <main class="app" id="app">
+    <header class="app-header">
+      <h1>Tasks</h1>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search tasks…" aria-label="Search tasks">
+        <select id="filter" aria-label="Filter tasks">
+          <option value="all">All</option>
+          <option value="active">Active</option>
+          <option value="completed">Completed</option>
+        </select>
+        <button id="clearAll" title="Clear all tasks">Clear</button>
+      </div>
+    </header>
+
+    <section class="add-area">
+      <input id="newText" placeholder="Add new task (press Enter or click +)" aria-label="New task">
+      <button id="addBtn">+</button>
+    </section>
+
+    <section id="treeRoot" class="tree-root" aria-live="polite"></section>
+
+    <footer class="app-footer">
+      <small>Modern To-Do • localStorage • Threaded (subtasks)</small>
+    </footer>
+  </main>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
